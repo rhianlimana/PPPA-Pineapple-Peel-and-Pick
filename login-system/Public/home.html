@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <title>HOME</title>
+</head>
+<body>
+  <header class="header" id="header"></header>
+
+  <main class="main">
+    <section class="home container" id="home">
+      <div class="swiper home-swiper">
+        <div class="swiper-wrapper">
+          <section class="swiper-slide">
+            <div class="home__content grid">
+              <div class="home__group">
+                <img src="assets/img/home_pin.gif" alt="" class="home__img">
+                <div class="home__indicator"></div>
+                <div class="home__details-img">
+                  <h4 class="home__details-title">
+                    You are logged in as: <strong id="username">Loading...</strong>
+                  </h4>
+                  <span class="home__details-subtitle" id="role">Loading role...</span>
+                </div>
+              </div>
+              <div class="home__data">
+                <h3 class="home__subtitle">Welcome to Home Page!</h3>
+                <h1 class="home__title">PPAP <br> <span class="txt_pip">Pineapple</span> Peel <br> and Pick</h1>
+                <p class="home__description">
+                  AI website where pineapples are counted, checked, and chosen — helping you spot the ripe from the raw with a simple pic using camera and make a perfect pick.
+                </p>
+                <div class="home__buttons">
+                  <button class="button" onclick="goToScanner()">Scanner</button>
+                  <button class="button" onclick="goToData()">Data Gathered</button>
+                  <button class="button" onclick="logout()">Log Out</button>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Script to display session info and handle actions -->
+  <script>
+    let userEmail = "";
+
+    fetch('/api/session')
+      .then(res => res.json())
+      .then(data => {
+        document.getElementById('username').textContent = data.username;
+        document.getElementById('role').textContent = `Role: ${data.role}`;
+        userEmail = data.email;
+        localStorage.setItem("email", data.email);
+      })
+      .catch(() => {
+        document.getElementById('username').textContent = 'Guest';
+        document.getElementById('role').textContent = 'Not logged in';
+      });
+
+    function goToScanner() {
+      if (userEmail) {
+        window.location.href = `http://127.0.0.1:5000/?user=${encodeURIComponent(userEmail)}`;
+      } else {
+        alert("User email not found. Please login again.");
+      }
+    }
+
+    function goToData() {
+      if (userEmail) {
+        window.location.href = `http://127.0.0.1:5000/data?user=${encodeURIComponent(userEmail)}`;
+      } else {
+        alert("User email not found. Please login again.");
+      }
+    }
+
+    function logout() {
+      localStorage.removeItem("email");
+      window.location.href = "/logout";
+    }
+  </script>
+</body>
+</html>

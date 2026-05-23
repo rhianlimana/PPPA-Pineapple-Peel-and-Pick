@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <title>Responsive Halloween Website</title>
+</head>
+<body>
+    <header class="header" id="header"></header>
+
+    <main class="main">
+        <section class="home container" id="home">
+            <div class="swiper home-swiper">
+                <div class="swiper-wrapper">
+                    <section class="swiper-slide">
+                        <div class="home__content grid">
+                            <div class="home__group">
+                                <img src="assets/img/ludicolo.png" alt="" class="home__img">
+                                <div class="home__indicator"></div>
+                                <div class="home__details-img">
+                                    <h4 class="home__details-title">The Labu “Reiza”</h4>
+                                    <span class="home__details-subtitle">The Living Pumpkin</span>
+                                </div>
+                            </div>
+                            <div class="home__data">
+                                <h3 class="home__subtitle">Snap Scan Select</h3>
+                                <h1 class="home__title">PPAP <br> <span class="txt_pip">Pinapple</span> Peel <br> and Pick</h1>
+                                <p class="home__description">AI website where pineapple are counted, checked, and chosen - helping you spot the ripe from the raw with a simple pic using camera and make a perfect pick.</p>
+                                <div class="home__buttons">
+                                    <a href="/login" class="button">Book Now</a> <!-- Button with Book Now text -->
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Add the login functionality here if it's not handled by backend -->
+    <script>
+        document.querySelector('.button').addEventListener('click', function(event) {
+            // Prevent default action to allow handling login
+            event.preventDefault();
+
+            // Assuming login is handled with a GET request to the /login route.
+            window.location.href = '/login';  // Redirect to login page
+        });
+    </script>
+</body>
+</html>

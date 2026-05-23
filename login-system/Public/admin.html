@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <title>Admin</title>
+</head>
+<body>
+  <header class="header" id="header"></header>
+
+  <main class="main">
+    <section class="home container" id="home">
+      <div class="swiper home-swiper">
+        <div class="swiper-wrapper">
+          <section class="swiper-slide">
+            <div class="home__content grid">
+              <div class="home__group">
+                <img src="assets/img/ludicolo.png" alt="" class="home__img">
+                <div class="home__indicator"></div>
+                <div class="home__details-img">
+                  <h4 class="home__details-title">
+                    You are logged in as: <strong id="username">Loading...</strong>
+                  </h4>
+                  <span class="home__details-subtitle" id="role">Loading role...</span>
+                </div>
+              </div>
+              <div class="home__data">
+                <h3 class="home__subtitle">Welcome to the Admin Page!</h3>
+                <h1 class="home__title">PPAP <br> <span class="txt_pip">Pineapple</span> Peel <br> and Pick</h1>
+                <p class="home__description">
+                  AI website where pineapples are counted, checked, and chosen — helping you spot the ripe from the raw with a simple pic using camera and make a perfect pick.
+                </p>
+                <div class="home__buttons">
+                  <a href="/accounts" class="button">Manage Accounts</a> <!-- Manage Accounts Button -->
+                  <a href="/logout" class="button">Log Out</a> <!-- Log Out Button -->
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Script to display session info -->
+  <script>
+    // Fetch session info from server and display it on the page
+    fetch('/api/session')
+      .then(res => res.json())
+      .then(data => {
+        // Display the logged-in user's username and role
+        document.getElementById('username').textContent = data.username;
+        document.getElementById('role').textContent = `Role: ${data.role}`;
+      })
+      .catch(() => {
+        // Fallback if session info can't be fetched (e.g., user is not logged in)
+        document.getElementById('username').textContent = 'Guest';
+        document.getElementById('role').textContent = 'Not logged in';
+      });
+  </script>
+</body>
+</html>

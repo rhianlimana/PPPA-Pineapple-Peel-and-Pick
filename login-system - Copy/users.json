@@ -1,0 +1,50 @@
+[
+  {
+    "username": "admin_jr",
+    "email": "test@gmail.com",
+    "password": "$2b$10$9BmCTXBBhcEwQaqZBxukqeLNwBkkKxyK73x0HtqzohXk6yL.kHjay",
+    "role": "admin"
+  },
+  {
+    "username": "test_user",
+    "email": "user@gmail.com",
+    "password": "$2b$10$dE29aVeg/nmetgKrO7waV.Cd0B4LwkAuAtsAdBy5AcjdBYNt3rt5K",
+    "role": "admin"
+  },
+  {
+    "username": "tite",
+    "email": "tite@gmail.com",
+    "password": "$2b$10$QaERAZdHvLFemvuhCMIFD.7e3Y91fO/OJhbQibmz6a5z.r1KCP6qK",
+    "role": "admin"
+  },
+  {
+    "username": "tite2",
+    "email": "tite2@gmail.com",
+    "password": "$2b$10$fmTNdVLCCzqieE5vH8BT1u32kxC19FnrOzqG5.qYeRXdU15Df2AcC",
+    "role": "user"
+  },
+  {
+    "username": "tite4",
+    "email": "tite4@gmail.com",
+    "password": "$2b$10$jnFkHz/.MmrcE8Aag3LqpuCRHZfhrHRi/X3Zw8OakHOeqgXFwcSpy",
+    "role": "user"
+  },
+  {
+    "username": "tiyte\\",
+    "email": "tiyte@gmail.com",
+    "password": "$2b$10$IZNykoIaqWg3VLQl046U2.EaYa9h8wtmCS3bed1rbIdxln1Z5mSDu",
+    "role": "user"
+  },
+  {
+    "username": "riku",
+    "email": "ada@gmail.com",
+    "password": "$2b$10$lmF6kX2khBXVwNo2A6/cN.NHxuwFWDtQA7jQ9b9b9jGprtAmcAJfa",
+    "role": "user"
+  },
+  {
+    "username": "poke",
+    "email": "poke@gmail.com",
+    "password": "$2b$10$bK7/Ydb.bslrIi6V8ibyhu5tuPPYE3b2ezZXgdQN/cprf6zXY0u4W",
+    "role": "user"
+  }
+]

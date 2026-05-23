@@ -1,0 +1,325 @@
+{
+    "tester@gmail.com": [
+        {
+            "date": "2025-05-11 01:51:54",
+            "image": "20250511_015154.jpg",
+            "counts": {
+                "Ripe": 2,
+                "Un_Ripe": 0,
+                "Semi_Ripe": 0
+            }
+        },
+        {
+            "date": "2025-05-11 01:51:59",
+            "image": "20250511_015159.jpg",
+            "counts": {
+                "Ripe": 2,
+                "Un_Ripe": 0,
+                "Semi_Ripe": 0
+            }
+        },
+        {
+            "date": "2025-05-11 02:37:41",
+            "image": "20250511_023741.jpg",
+            "counts": {
+                "Ripe": 1,
+                "Un_Ripe": 0,
+                "Semi_Ripe": 0
+            }
+        },
+        {
+            "date": "2025-05-11 02:37:42",
+            "image": "20250511_023742.jpg",
+            "counts": {
+                "Ripe": 1,
+                "Un_Ripe": 0,
+                "Semi_Ripe": 0
+            }
+        },
+        {
+            "date": "2025-05-11 10:50:05",
+            "image": "20250511_105005.jpg",
+            "counts": {
+                "Ripe": 1,
+                "Un_Ripe": 0,
+                "Semi_Ripe": 0
+            }
+        },
+        {
+            "date": "2025-05-11 12:40:23",
+            "image": "20250511_124023.jpg",
+            "counts": {
+                "Ripe": 1,
+                "Un_Ripe": 0,
+                "Semi_Ripe": 0
+            }
+        },
+        {
+            "date": "2025-05-11 12:40:26",
+            "image": "20250511_124026.jpg",
+            "counts": {
+                "Ripe": 1,
+                "Un_Ripe": 0,
+                "Semi_Ripe": 0
+            }
+        },
+        {
+            "date": "2025-05-11 12:54:01",
+            "image": "20250511_125401.jpg",
+            "counts": {
+                "Ripe": 1,
+                "Un_Ripe": 0,
+                "Semi_Ripe": 0
+            }
+        },
+        {
+            "date": "2025-05-11 15:38:10",
+            "image": "20250511_153810.jpg",
+            "counts": {
+                "Ripe": 1,
+                "Un_Ripe": 0,
+                "Semi_Ripe": 0
+            }
+        },
+        {
+            "date": "2025-05-11 15:40:59",
+            "image": "20250511_154059.jpg",
+            "counts": {
+                "Ripe": 1,
+                "Un_Ripe": 0,
+                "Semi_Ripe": 0
+            }
+        },
+        {
+            "date": "2025-05-12 11:00:34",
+            "image": "20250512_110034.jpg",
+            "counts": {
+                "Ripe": 1,
+                "Un_Ripe": 0,
+                "Semi_Ripe": 0
+            }
+        },
+        {
+            "date": "2025-05-12 12:38:46",
+            "image": "20250512_123846.jpg",
+            "counts": {
+                "Ripe": 1,
+                "Un_Ripe": 1,
+                "Semi_Ripe": 0
+            }
+        },
+        {
+            "date": "2025-05-12 12:53:44",
+            "image": "20250512_125344.jpg",
+            "counts": {
+                "Ripe": 1,
+                "Un_Ripe": 1,
+                "Semi_Ripe": 0
+            }
+        },
+        {
+            "date": "2025-05-12 13:13:44",
+            "image": "20250512_131344.jpg",
+            "counts": {
+                "Ripe": 1,
+                "Un_Ripe": 1,
+                "Semi_Ripe": 0
+            }
+        },
+        {
+            "date": "2025-05-13 09:47:51",
+            "image": "20250513_094751.jpg",
+            "counts": {
+                "Ripe": 1,
+                "Un_Ripe": 1,
+                "Semi_Ripe": 0
+            }
+        },
+        {
+            "date": "2025-05-13 17:28:13",
+            "image": "20250513_172813.jpg",
+            "counts": {
+                "Ripe": 2,
+                "Un_Ripe": 1,
+                "Semi_Ripe": 0
+            }
+        },
+        {
+            "date": "2025-05-13 17:29:32",
+            "image": "20250513_172932.jpg",
+            "counts": {
+                "Ripe": 1,
+                "Un_Ripe": 0,
+                "Semi_Ripe": 1
+            }
+        },
+        {
+            "date": "2025-05-13 17:37:57",
+            "image": "20250513_173757.jpg",
+            "counts": {
+                "Ripe": 3,
+                "Un_Ripe": 1,
+                "Semi_Ripe": 0
+            }
+        },
+        {
+            "date": "2025-05-13 17:38:27",
+            "image": "20250513_173827.jpg",
+            "counts": {
+                "Ripe": 1,
+                "Un_Ripe": 1,
+                "Semi_Ripe": 0
+            }
+        },
+        {
+            "date": "2025-05-13 17:38:34",
+            "image": "20250513_173834.jpg",
+            "counts": {
+                "Ripe": 1,
+                "Un_Ripe": 1,
+                "Semi_Ripe": 0
+            }
+        },
+        {
+            "date": "2025-05-13 17:38:36",
+            "image": "20250513_173836.jpg",
+            "counts": {
+                "Ripe": 1,
+                "Un_Ripe": 1,
+                "Semi_Ripe": 0
+            }
+        },
+        {
+            "date": "2025-05-14 00:32:46",
+            "image": "20250514_003246.jpg",
+            "counts": {
+                "Un_Ripe": 0,
+                "Semi_Ripe": 0,
+                "Ripe": 0
+            }
+        },
+        {
+            "date": "2025-05-14 00:38:50",
+            "image": "20250514_003850.jpg",
+            "counts": {
+                "Un_Ripe": 0,
+                "Semi_Ripe": 0,
+                "Ripe": 1
+            }
+        },
+        {
+            "date": "2025-05-14 15:30:48",
+            "image": "20250514_153048.jpg",
+            "counts": {
+                "Un_Ripe": 0,
+                "Semi_Ripe": 0,
+                "Ripe": 0
+            }
+        },
+        {
+            "date": "2025-05-14 15:30:51",
+            "image": "20250514_153051.jpg",
+            "counts": {
+                "Un_Ripe": 0,
+                "Semi_Ripe": 0,
+                "Ripe": 1
+            }
+        },
+        {
+            "date": "2025-05-14 15:32:49",
+            "image": "20250514_153249.jpg",
+            "counts": {
+                "Un_Ripe": 0,
+                "Semi_Ripe": 0,
+                "Ripe": 0
+            }
+        },
+        {
+            "date": "2025-05-14 16:31:37",
+            "image": "20250514_163137.jpg",
+            "counts": {
+                "Un_Ripe": 1,
+                "Semi_Ripe": 0,
+                "Ripe": 1
+            }
+        },
+        {
+            "date": "2025-05-14 18:21:20",
+            "image": "20250514_182120.jpg",
+            "counts": {
+                "Un_Ripe": 0,
+                "Semi_Ripe": 0,
+                "Ripe": 1
+            }
+        }
+    ],
+    "tete@gmail.com": [
+        {
+            "date": "2025-05-14 15:35:22",
+            "image": "20250514_153522.jpg",
+            "counts": {
+                "Un_Ripe": 1,
+                "Semi_Ripe": 0,
+                "Ripe": 1
+            }
+        },
+        {
+            "date": "2025-05-14 15:36:16",
+            "image": "20250514_153616.jpg",
+            "counts": {
+                "Un_Ripe": 0,
+                "Semi_Ripe": 1,
+                "Ripe": 1
+            }
+        },
+        {
+            "date": "2025-05-14 15:40:16",
+            "image": "20250514_154016.jpg",
+            "counts": {
+                "Un_Ripe": 0,
+                "Semi_Ripe": 0,
+                "Ripe": 1
+            }
+        },
+        {
+            "date": "2025-05-14 15:43:47",
+            "image": "20250514_154347.jpg",
+            "counts": {
+                "Un_Ripe": 0,
+                "Semi_Ripe": 0,
+                "Ripe": 0
+            }
+        },
+        {
+            "date": "2025-05-14 15:44:15",
+            "image": "20250514_154415.jpg",
+            "counts": {
+                "Un_Ripe": 1,
+                "Semi_Ripe": 1,
+                "Ripe": 1
+            }
+        }
+    ],
+    "rhian@gmail.com": [
+        {
+            "date": "2025-05-14 17:45:32",
+            "image": "20250514_174532.jpg",
+            "counts": {
+                "Un_Ripe": 0,
+                "Semi_Ripe": 1,
+                "Ripe": 1
+            }
+        }
+    ],
+    "carl@gmail.com": [
+        {
+            "date": "2025-05-14 17:56:26",
+            "image": "20250514_175626.jpg",
+            "counts": {
+                "Un_Ripe": 1,
+                "Semi_Ripe": 0,
+                "Ripe": 1
+            }
+        }
+    ]
+}

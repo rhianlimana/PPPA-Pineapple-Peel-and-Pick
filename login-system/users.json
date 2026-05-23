@@ -1,0 +1,38 @@
+[
+  {
+    "username": "admin_jr",
+    "email": "test@gmail.com",
+    "password": "$2b$10$9BmCTXBBhcEwQaqZBxukqeLNwBkkKxyK73x0HtqzohXk6yL.kHjay",
+    "role": "admin"
+  },
+  {
+    "username": "tester",
+    "email": "tester@gmail.com",
+    "password": "$2b$10$Kmm29ztTnkBPYW2LhATYKO/eX72N45fYNyKi2SxawFdhqhAy0yLNy",
+    "role": "user"
+  },
+  {
+    "username": "titi",
+    "email": "titi@gmail.com",
+    "password": "$2b$10$6pZ0FjPwiYcJZoT5HNKSweouS9y76EGqeEnki7jUeWl7lg4JXutDG",
+    "role": "user"
+  },
+  {
+    "username": "rhian",
+    "email": "rhian@gmail.com",
+    "password": "$2b$10$.6EI7vmysSJtTiwz403Vie.0NN8tMabCEAq2ELCyheBvK2tAYe5t2",
+    "role": "user"
+  },
+  {
+    "username": "carl",
+    "email": "carl@gmail.com",
+    "password": "$2b$10$Em4ODvbaxirCe4paMp8NVueoAcYipv3YwUEu1rDe2aaFLUpss8/h6",
+    "role": "user"
+  },
+  {
+    "username": "tetete",
+    "email": "tetete@gmail.com",
+    "password": "$2b$10$tIRt65wFRIsbKzoXrMEGQ.Ycn15D141ETNYfGnU7QCCBFvEuKnSQS",
+    "role": "user"
+  }
+]

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pineapple Ripeness Detection</title>
+  <style>
+    body { background: #6cb443; font-family: Arial; text-align: center; color: white; }
+    .button { padding: 15px 25px; font-size: 16px; margin: 10px; border: none; border-radius: 10px; cursor: pointer; }
+    .open { background-color: #28a745; }
+    .off { background-color: #dc3545; }
+    .capture { background-color: #ffc107; color: black; }
+    .data { background-color: #007bff; position: absolute; top: 20px; right: 20px; }
+    #prediction { margin-top: 15px; font-size: 20px; font-weight: bold; }
+    #video-container { border: 3px solid white; margin: 20px auto; width: fit-content; height: 485px; width: 642px; top: 0; left: 0; background-color: red; }
+  </style>
+</head>
+<body>
+  <h1>Pineapple Ripeness Detection</h1>
+  
+  <a href="/data">
+    <button class="button data">Data Taken</button>
+  </a>
+
+  <div id="video-container">
+    <img id="video" src="" style="max-width: 640px; display: none;">
+  </div>
+
+  <div id="prediction"></div>
+
+  <button class="button open" id="start">Start Camera</button>
+  <button class="button off" id="stop">Stop Camera</button>
+  <button class="button capture" id="capture">Capture</button>
+
+  <a href="http://localhost:3000/home">
+    <button class="button">← Back to Home</button>
+  </a>
+
+  <script>
+    document.getElementById('start').onclick = function() {
+      fetch('/start')
+        .then(response => {
+          if (response.ok) {
+            const video = document.getElementById('video');
+            video.src = '/video_feed?' + new Date().getTime();  // Avoid cache
+            video.style.display = 'block';  // Show video
+            alert('Camera started');
+          } else {
+            alert('Failed to start camera');
+          }
+        })
+        .catch(error => console.error('Error starting camera:', error));
+    };
+
+    document.getElementById('stop').onclick = function() {
+      fetch('/stop')
+        .then(response => {
+          const video = document.getElementById('video');
+          video.src = '';  // Stop stream
+          video.style.display = 'none';  // Hide video
+          alert('Camera stopped');
+        })
+        .catch(error => console.error('Error stopping camera:', error));
+    };
+
+    document.getElementById('capture').onclick = function() {
+      fetch('/capture')
+        .then(response => response.json())
+        .then(data => {
+          let prediction = 'No Predictions';
+          if (data.counts) {
+            prediction = `Ripe: ${data.counts.Ripe}, Semi-Ripe: ${data.counts.Semi_Ripe}, Un-Ripe: ${data.counts.Un_Ripe}`;
+          }
+          document.getElementById('prediction').innerText = prediction;
+        })
+        .catch(error => console.error('Error capturing image:', error));
+    };
+
+    // Auto-reconnect to the video feed if already running
+    window.onload = function() {
+      const video = document.getElementById('video');
+      fetch('/video_feed', { method: 'HEAD' })  // check if feed is available
+        .then(response => {
+          if (response.ok) {
+            video.src = '/video_feed?' + new Date().getTime();  // Avoid cache
+            video.style.display = 'block';
+          }
+        })
+        .catch(err => {
+          console.warn('Camera feed not available on load', err);
+        });
+    };
+  </script>
+</body>
+</html>

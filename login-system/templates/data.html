@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Data Log</title>
+  <style>
+    body { background: #f0f0f0; font-family: Arial; color: #333; padding: 20px; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #ccc; padding: 10px; text-align: center; }
+    th { background-color: #6cb443; color: white; }
+    img { width: 100px; }
+  </style>
+</head>
+<body>
+  <h2>Pineapple Detection Data Log</h2>
+  <table>
+    <tr>
+      <th>Date</th>
+      <th>Time</th>
+      <th>Ripe</th>
+      <th>Un-Ripe</th>
+      <th>Semi-Ripe</th>
+      <th>Total: Pineapple</th>
+      <th>Image (.jpeg)</th>
+    </tr>
+    {% if data %}
+      {% for row in data %}
+      <tr>
+        <td>{{ row.date }}</td>
+        <td>{{ row.time }}</td>
+        <td>{{ row.ripe }}</td>
+        <td>{{ row.unripe }}</td>
+        <td>{{ row.semiripe }}</td>
+        <td>{{ row.total }}</td>
+        <td><a href="/PINE/{{ row.image }}" target="_blank"><img src="/PINE/{{ row.image }}"></a></td>
+      </tr>
+      {% endfor %}
+    {% else %}
+      <tr>
+        <td colspan="7">No data available yet. Start capturing to log pineapples.</td>
+      </tr>
+    {% endif %}
+  </table>
+  
+
+  <a href="{{ url_for('index') }}">
+    <button class="button data">Back to Scanner</button>
+  </a>
+
+  <a href="http://localhost:3000/home">
+  <button class="button">← Back to Home</button>
+  </a>
+
+
+
+</body>
+</html>

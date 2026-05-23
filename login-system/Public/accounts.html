@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Accounts</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #f0f0f0;
+    }
+    h2 {
+      color: #333;
+      margin-bottom: 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+      background-color: white;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    th, td {
+      padding: 12px;
+      text-align: left;
+      border: 1px solid #ddd;
+    }
+    th {
+      background-color: #4CAF50;
+      color: white;
+    }
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+    tr:hover {
+      background-color: #f1f1f1;
+    }
+    select {
+      padding: 6px 12px;
+      border-radius: 4px;
+      border: 1px solid #ddd;
+    }
+    .update-btn {
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-left: 8px;
+    }
+    .delete-btn {
+      background-color: #ff4444;
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .update-btn:hover {
+      background-color: #45a049;
+    }
+    .delete-btn:hover {
+      background-color: #cc0000;
+    }
+    a {
+      color: #4CAF50;
+      text-decoration: none;
+      padding: 8px 16px;
+      border: 1px solid #4CAF50;
+      border-radius: 4px;
+    }
+    a:hover {
+      background-color: #4CAF50;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <h2>Manage Accounts</h2>
+  <table id="userTable">
+    <thead>
+      <tr>
+        <th>Username</th>
+        <th>Email</th>
+        <th>Role</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Filled by JavaScript -->
+    </tbody>
+  </table>
+  <a href="/home">Back to Home</a>
+
+  <script>
+    async function loadUsers() {
+      const res = await fetch('/api/users');
+      const users = await res.json();
+      const tbody = document.querySelector('#userTable tbody');
+      tbody.innerHTML = '';
+
+      users.forEach(user => {
+        const row = document.createElement('tr');
+        row.innerHTML = `
+          <td>${user.username}</td>
+          <td>${user.email}</td>
+          <td>
+            <select class="role-select">
+              <option value="user" ${user.role === 'user' ? 'selected' : ''}>User</option>
+              <option value="admin" ${user.role === 'admin' ? 'selected' : ''}>Admin</option>
+            </select>
+          </td>
+          <td>
+            <button class="update-btn" data-username="${user.username}">Update</button>
+            <button class="delete-btn" data-username="${user.username}">Delete</button>
+          </td>
+        `;
+        tbody.appendChild(row);
+      });
+
+      document.querySelectorAll('.update-btn').forEach(button => {
+        button.addEventListener('click', async () => {
+          const username = button.dataset.username;
+          const role = button.closest('tr').querySelector('.role-select').value;
+
+          const res = await fetch(`/api/change-role/${username}`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ role })
+          });
+
+          if (res.ok) {
+            alert('Role updated');
+            loadUsers();
+          } else {
+            alert('Failed to update role');
+          }
+        });
+      });
+
+      document.querySelectorAll('.delete-btn').forEach(button => {
+        button.addEventListener('click', async () => {
+          const username = button.dataset.username;
+          if (!confirm(`Delete ${username}?`)) return;
+
+          const res = await fetch(`/api/delete/${username}`, {
+            method: 'POST'
+          });
+
+          if (res.ok) {
+            alert('User deleted');
+            loadUsers();
+          } else {
+            alert('Failed to delete user');
+          }
+        });
+      });
+    }
+
+    window.onload = loadUsers;
+  </script>
+</body>
+</html>
